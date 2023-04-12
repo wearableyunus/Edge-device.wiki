@@ -9,3 +9,6 @@ https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 
 ###  Source Code
 [Arduino code sample.txt](https://github.com/wearableyunus/Edge-device/files/11210233/Arduino.code.sample.txt)
+
+### Equipment list
+[equipment list.docx](https://github.com/wearableyunus/Edge-device/files/11210247/equipment.list.docx)
