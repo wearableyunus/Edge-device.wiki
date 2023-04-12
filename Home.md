@@ -6,6 +6,11 @@ https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 
 ![electronic design](https://user-images.githubusercontent.com/97175267/231428162-c19cb2d4-ebb0-44e1-a13b-2d9b4c29bd11.jpg)
 
+### 3D Case design
+![thumbnail_Screenshot 2023-04-12 at 11 23 55](https://user-images.githubusercontent.com/97175267/231434590-adba2fed-cc0d-42e4-ba16-7ed532d71277.jpg)
+![thumbnail_Screenshot 2023-04-12 at 11 24 19](https://user-images.githubusercontent.com/97175267/231434594-00ee7717-9f44-4e65-a1f8-38d2c02f4d7e.jpg)
+
+
 ### Flow chart of the working system
 ![flowchart](https://user-images.githubusercontent.com/97175267/231430476-9110884e-a52a-4eb2-852a-ccb5b1a6aa4b.jpg)
 
