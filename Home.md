@@ -1,4 +1,7 @@
-Demonstration of the edge device for real-time temporal gait analysis
+# Demonstration of the edge device for real-time temporal gait analysis
 
 https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
-[Video](https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik)
+
+# Electronic Design
+
+![electronic design](https://user-images.githubusercontent.com/97175267/231428162-c19cb2d4-ebb0-44e1-a13b-2d9b4c29bd11.jpg)
