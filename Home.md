@@ -1,5 +1,5 @@
 ###  Demonstration of the edge device for real-time temporal gait analysis
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6t1Lq5DDZz5-EbP7wzd1RSKq0L4m280xGHQ&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6t1Lq5DDZz5-EbP7wzd1RSKq0L4m280xGHQ&usqp=CAU) ### Youtube video link
 https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 
 
