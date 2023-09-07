@@ -12,6 +12,9 @@ https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 ![thumbnail_Screenshot 2023-04-12 at 11 23 55](https://user-images.githubusercontent.com/97175267/231434590-adba2fed-cc0d-42e4-ba16-7ed532d71277.jpg)
 ![thumbnail_Screenshot 2023-04-12 at 11 24 19](https://user-images.githubusercontent.com/97175267/231434594-00ee7717-9f44-4e65-a1f8-38d2c02f4d7e.jpg)
 
+### System/Device Introduction
+![Digital health wellbeing](https://github.com/wearableyunus/Edge-device/assets/97175267/3c0261ce-7d04-4fa4-8335-5290ea4febff)
+
 
 ### Flow chart of the working system
 ![flowchart](https://user-images.githubusercontent.com/97175267/231430476-9110884e-a52a-4eb2-852a-ccb5b1a6aa4b.jpg)
