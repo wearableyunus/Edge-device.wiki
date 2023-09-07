@@ -16,8 +16,10 @@ https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 ![Digital health wellbeing](https://github.com/wearableyunus/Edge-device/assets/97175267/3c0261ce-7d04-4fa4-8335-5290ea4febff)
 
 
-### Flow chart of the working system
-![flowchart](https://user-images.githubusercontent.com/97175267/231430476-9110884e-a52a-4eb2-852a-ccb5b1a6aa4b.jpg)
+### Flow char
+![Digital health wellbeing](https://github.com/wearableyunus/Edge-device/assets/97175267/e781d391-0de2-4990-a930-305cb76e9578)
+t of the working system
+
 
 ###  Source Code
 [Arduino code sample.txt](https://github.com/wearableyunus/Edge-device/files/11210233/Arduino.code.sample.txt)
