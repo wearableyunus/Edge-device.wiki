@@ -19,6 +19,8 @@ https://www.youtube.com/watch?v=6QCSk0FG434&ab_channel=YunusCelik
 ### Flow chart of the working system
 ![Digital health wellbeing](https://github.com/wearableyunus/Edge-device/assets/97175267/e781d391-0de2-4990-a930-305cb76e9578)
 
+### Validation
+![Digital health wellbeing](https://github.com/wearableyunus/Edge-device/assets/97175267/29c9494c-cc4c-4ea6-a8ae-5542c35fda81)
 
 
 ###  Source Code
